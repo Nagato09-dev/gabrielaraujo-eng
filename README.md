@@ -8,6 +8,8 @@
     <a href="https://github.com/gabrielaraujo-eng?tab=repositories">Projetos no GitHub</a>
     ·
     <a href="https://www.linkedin.com/in/gabriel-lúcio-de-araújo-b179b93b4/">LinkedIn</a>
+    ·
+    <a href="https://leetcode.com/u/gabriel-lucio-de-araujo">LeetCode</a>
   </p>
 </div>
 
