@@ -157,7 +157,15 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
 ## GitHub Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/gabrielaraujo-eng/gh-pages/github-snake.gif?v=44932817155" alt="Animação Snake das contribuições do GitHub" />
+  <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/gabrielaraujo-eng/gh-pages/github-snake-red.gif" alt="Animação Snake das contribuições do GitHub" />
+</p>
+
+## LeetCode
+
+<p align="center">
+  <a href="https://leetcode.com/u/gabriel-lucio-de-araujo">
+    <img src="https://leetcard.jacoblin.cool/gabriel-lucio-de-araujo?colors=000000,000000,ffffff,ffffff,ff0000,cc0000,660000,330000&cache=0" alt="Estatísticas do LeetCode de Gabriel Lúcio de Araújo" />
+  </a>
 </p>
 
 ## Formação e contato
