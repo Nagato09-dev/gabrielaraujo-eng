@@ -157,7 +157,7 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
 ## GitHub Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/gabrielaraujo-eng/output/github-snake.gif" alt="Animação Snake das contribuições do GitHub" />
+  <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/gabrielaraujo-eng/gh-pages/github-snake.gif" alt="Animação Snake das contribuições do GitHub" />
 </p>
 
 ## Formação e contato
