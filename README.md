@@ -154,6 +154,12 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
   <img src="https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=ff0000" alt="VS Code" />
 </p>
 
+## GitHub Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/gabrielaraujo-eng/output/github-snake.gif" alt="Animação Snake das contribuições do GitHub" />
+</p>
+
 ## Formação e contato
 
 Curso Técnico em Desenvolvimento de Sistemas no SENAI, com estudos de desenvolvimento web, back-end, bancos de dados e modelagem. Em projetos de equipe, pratico comunicação, organização de tarefas e versionamento.
