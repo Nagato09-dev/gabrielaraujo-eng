@@ -3,7 +3,7 @@
   <p><strong>Desenvolvedor Full Stack em formação · <a href="https://gabrielaraujo-eng.github.io/Curso_senai/">Curso_SENAI</a></strong></p>
   <p>Transformo ideias e estudos em aplicações web, experiências interativas e projetos práticos.</p>
   <p>
-    <a href="https://gabriel-lucio-arcade-c27ec.web.app/arcade/jogos/rpg/">Jogar Aethra Online</a>
+    <a href="https://gabrielaraujo-eng.github.io/aethra-online/">Jogar Aethra Online — RPG 2.6.8</a> · <a href="https://github.com/gabrielaraujo-eng/aethra-online">Repositório</a>
     ·
     <a href="https://github.com/gabrielaraujo-eng?tab=repositories">Projetos no GitHub</a>
     ·
@@ -20,6 +20,13 @@
 Sou estudante de Desenvolvimento de Sistemas no SENAI e gosto de construir soluções que combinam lógica, tecnologia e uma experiência simples para quem usa. Meus projetos incluem aplicações web, ferramentas interativas, jogos de navegador, estudos de programação e trabalhos feitos em equipe.
 
 Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vite, JavaScript, lógica de programação, bancos de dados relacionais, Firebase e versionamento com Git e GitHub.
+
+## Projeto em destaque
+
+**Aethra Online — RPG 2.6.8** é um RPG de navegador em JavaScript e Three.js, com exploração, combate, personagens, saves locais, exportação/importação e integração opcional com o Arcade.
+
+- [Jogar no GitHub Pages](https://gabrielaraujo-eng.github.io/aethra-online/)
+- [Abrir o repositório](https://github.com/gabrielaraujo-eng/aethra-online)
 
 ## Pré-visualizações dos projetos
 
