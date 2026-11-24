@@ -23,7 +23,7 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
 
 ## Projeto em destaque
 
-**Aethra Online — RPG 2.6.8** é um RPG de navegador em JavaScript e Three.js, com exploração, combate, personagens, saves locais, exportação/importação e integração opcional com o Arcade.
+**Aethra Online — RPG** é um RPG de navegador em JavaScript e Three.js, com exploração, combate, personagens, saves locais, exportação/importação e integração opcional com o Arcade.
 
 - [Jogar no GitHub Pages](https://gabrielaraujo-eng.github.io/aethra-online/)
 - [Abrir o repositório](https://github.com/gabrielaraujo-eng/aethra-online)
