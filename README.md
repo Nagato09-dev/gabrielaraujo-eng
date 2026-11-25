@@ -183,9 +183,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
       <strong>Math Dictionary Haskell</strong><br />
       <a href="https://gabrielaraujo-eng.github.io/math-dictionary-haskell/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/math-dictionary-haskell">Repositório</a>
     </td>
-    <td width="50%"></td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">
         <img src="assets/manutencao-industrial-menu-cover.png" alt="Captura do menu inicial do projeto Manutenção Industrial — Banco de Dados SENAI" width="100%" />
@@ -193,7 +190,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
       <strong>Manutenção Industrial — Banco de Dados · SENAI</strong><br />
       <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/manutencao-industrial-banco-360">Repositório</a>
     </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
