@@ -162,7 +162,7 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
   <tr>
     <td align="center" width="50%">
       <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">
-        <img src="assets/manutencao-industrial-banner.jpg" alt="Banner de abertura do projeto Manutenção Industrial — Banco de Dados SENAI" width="100%" />
+        <img src="assets/manutencao-industrial-slide-01.png" alt="Print do primeiro slide do projeto Manutenção Industrial — Banco de Dados SENAI" width="100%" />
       </a><br />
       <strong>Manutenção Industrial — Banco de Dados · SENAI</strong><br />
       <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/manutencao-industrial-banco-360">Repositório</a>
