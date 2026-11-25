@@ -144,12 +144,21 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
   </tr>
   <tr>
     <td align="center" width="50%">
+    <a href="https://gabrielaraujo-eng.github.io/xadrez/">
+    <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/xadrez/main/assets/xadrez-banner.png" alt="Prévia do Xadrez" width="100%" />
+    </a><br />
+    <strong>Xadrez</strong><br />
+    <a href="https://gabrielaraujo-eng.github.io/xadrez/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/xadrez">Repositório</a>
+    </td>
+    <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/CapivaPizza/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/CapivaPizza/main/img/og-share.jpg" alt="Prévia do CapivaPizza" width="100%" />
     </a><br />
     <strong>CapivaPizza</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/CapivaPizza/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/CapivaPizza">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/SmartCoffee/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/SmartCoffee/main/IMG/og-share.jpg" alt="Prévia do SmartCoffee" width="100%" />
@@ -157,8 +166,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>SmartCoffee</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/SmartCoffee/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/SmartCoffee">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/math-formulas-site/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/math-formulas-site/main/og-share.png" alt="Prévia do Math Formulas Site" width="100%" />
@@ -166,6 +173,8 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Math Formulas Site</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/math-formulas-site/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/math-formulas-site">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/math-dictionary-haskell/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/math-dictionary-haskell/main/og-share.png" alt="Prévia do Math Dictionary Haskell" width="100%" />
@@ -173,8 +182,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Math Dictionary Haskell</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/math-dictionary-haskell/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/math-dictionary-haskell">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/prime-calculator/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/prime-calculator/main/og-share.png" alt="Prévia do Prime Calculator" width="100%" />
