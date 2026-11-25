@@ -159,6 +159,16 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
       <a href="https://gabrielaraujo-eng.github.io/CapivaPizza/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/CapivaPizza">Repositório</a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">
+        <img src="assets/manutencao-industrial-banner.jpg" alt="Banner de abertura do projeto Manutenção Industrial — Banco de Dados SENAI" width="100%" />
+      </a><br />
+      <strong>Manutenção Industrial — Banco de Dados · SENAI</strong><br />
+      <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/manutencao-industrial-banco-360">Repositório</a>
+    </td>
+    <td width="50%"></td>
+  </tr>
 </table>
 
 ## O que faço
