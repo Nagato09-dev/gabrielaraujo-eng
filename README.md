@@ -3,9 +3,9 @@
   <p><strong>Desenvolvedor Full Stack em formação · <a href="https://gabrielaraujo-eng.github.io/Curso_senai/">Curso_SENAI</a></strong></p>
   <p>Transformo ideias e estudos em aplicações web, experiências interativas e projetos práticos.</p>
   <p>
-    <a href="https://gabrielaraujo-eng.github.io/aethra-online/">Jogar Aethra Online</a> · <a href="https://github.com/gabrielaraujo-eng/aethra-online">Repositório</a>
+    <a href="https://gabrielaraujo-eng.github.io/aethra-online/">Jogar Aethra Online</a> 
     ·
-    <a href="https://github.com/gabrielaraujo-eng?tab=repositories">Projetos no GitHub</a>
+    <a href="https://github.com/gabrielaraujo-eng?tab=repositories">Repositórios no GitHub</a>
     ·
     <a href="https://www.linkedin.com/in/gabriel-lúcio-de-araújo-b179b93b4/">LinkedIn</a>
     ·
