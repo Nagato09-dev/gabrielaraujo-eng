@@ -22,11 +22,9 @@ Sou estudante de Desenvolvimento de Sistemas no SENAI e gosto de construir solu�
 Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vite, JavaScript, lógica de programação, bancos de dados relacionais, Firebase e versionamento com Git e GitHub.
 
 ## Projeto em destaque
-
-**Aethra Online — RPG** é um RPG de navegador em JavaScript e Three.js, com exploração, combate, personagens, saves locais, exportação/importação e integração opcional com o Arcade.
-
-- [Jogar no GitHub Pages](https://gabrielaraujo-eng.github.io/aethra-online/)
-- [Abrir o repositório](https://github.com/gabrielaraujo-eng/aethra-online)
+**Manutenção Industrial · Banco de Dados · SENAI** é uma apresentação interativa desenvolvida pelo Grupo Vingadores do SENAI, mostrando como conceitos de bancos de dados podem ser aplicados à manutenção industrial. O projeto reúne 21 slides sobre fundamentos, modelagem relacional, dicionário de dados e exemplos SQL, além de quiz de revisão e do jogo original **Turno em Alerta**.
+- [Acessar a apresentação](https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/)
+- [Abrir o repositório](https://github.com/gabrielaraujo-eng/manutencao-industrial-banco-360)
 
 ## Pré-visualizações dos projetos
 <table>
