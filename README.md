@@ -239,7 +239,7 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gabrielaraujo-eng&show_icons=true&include_all_commits=true&rank_icon=default&line_height=27&hide_border=false&bg_color=000000&title_color=ff0000&text_color=ffffff&icon_color=ff0000&border_color=ff0000" alt="Estatísticas do GitHub de Gabriel Lúcio de Araújo, classificação B+" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gabrielaraujo-eng&show_icons=true&include_all_commits=true&rank_icon=default&line_height=27&hide_border=false&bg_color=000000&title_color=ff0000&text_color=ffffff&icon_color=ff0000&border_color=ff0000" alt="Estatísticas atuais do GitHub de Gabriel Lúcio de Araújo" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielaraujo-eng&layout=compact&langs_count=10&hide_border=false&bg_color=000000&title_color=ff0000&text_color=ffffff&icon_color=ff0000&border_color=ff0000" alt="Principais linguagens de Gabriel Lúcio de Araújo" height="180" />
 </p>
 
@@ -249,10 +249,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gabrielaraujo-eng&theme=github_dark" alt="Resumo de atividade do perfil no GitHub" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gabrielaraujo-eng&bg_color=000000&color=ff0000&line=ff0000&point=ffffff&area=true&hide_border=true" alt="Gráfico de atividade do GitHub" />
 </p>
 
 <p align="center">
