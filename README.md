@@ -252,7 +252,7 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/ff0000/gabrielaraujo-eng" alt="Gráfico anual de contribuições de Gabriel Lúcio de Araújo no GitHub" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gabrielaraujo-eng&bg_color=000000&color=ff0000&line=ff0000&point=ffffff&area=true&hide_border=true" alt="Gráfico de atividade diária no GitHub, com contribuições por dia" width="100%" />
 </p>
 
 <p align="center">
