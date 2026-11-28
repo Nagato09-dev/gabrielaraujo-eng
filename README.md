@@ -252,6 +252,10 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
 </p>
 
 <p align="center">
+  <img src="https://ghchart.rshah.org/ff0000/gabrielaraujo-eng" alt="Gráfico anual de contribuições de Gabriel Lúcio de Araújo no GitHub" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=gabrielaraujo-eng&color=ff0000&style=for-the-badge&label=VISITAS" alt="Visitas ao perfil" />
   <img src="https://img.shields.io/github/followers/gabrielaraujo-eng?style=for-the-badge&color=ff0000&labelColor=000000&label=SEGUIDORES" alt="Seguidores no GitHub" />
   <img src="https://img.shields.io/github/stars/gabrielaraujo-eng?style=for-the-badge&color=ff0000&labelColor=000000&label=ESTRELAS" alt="Estrelas recebidas nos repositórios" />
