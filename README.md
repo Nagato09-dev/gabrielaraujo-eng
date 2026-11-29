@@ -59,6 +59,11 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
   </tr>
   <tr>
     <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/slukilla/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/slukilla/main/assets/slukilla-banner.png" alt="Prévia da SluKilla" width="100%" /></a><br />
+      <h3>SluKilla</h3>
+      <a href="https://gabrielaraujo-eng.github.io/slukilla/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/slukilla">Repositório</a>
+    </td>
+    <td align="center" width="50%">
       <a href="https://gabrielaraujo-eng.github.io/super-mauricio/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/super-mauricio/main/assets/super-mauricio-banner.png" alt="Prévia do SuperMauricio" width="100%" /></a><br />
       <h3>SuperMauricio</h3>
       <a href="https://gabrielaraujo-eng.github.io/super-mauricio/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/super-mauricio">Repositório</a>
