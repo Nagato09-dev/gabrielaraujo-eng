@@ -103,7 +103,7 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
   </tr>
 </table>
 
-<h1 align="center">EXPERIÊNCIA</h1>
+<h1 align="center">EXPERIÊNCIAS</h1>
 
 <table width="100%">
   <tr>
