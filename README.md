@@ -68,43 +68,42 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
       <h3>SuperMauricio</h3>
       <a href="https://gabrielaraujo-eng.github.io/super-mauricio/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/super-mauricio">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://gabrielaraujo-eng.github.io/bastiao-3d/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/bastiao-3d/main/assets/bastiao-3d-banner.png" alt="Prévia do Bastião 3D" width="100%" /></a><br />
       <h3>Bastião 3D</h3>
       <a href="https://gabrielaraujo-eng.github.io/bastiao-3d/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/bastiao-3d">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://gabrielaraujo-eng.github.io/cassino-pixel/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/cassino-pixel/main/assets/cassino-pixel-banner.png" alt="Prévia do Cassino Pixel" width="100%" /></a><br />
       <h3>Cassino Pixel</h3>
       <a href="https://gabrielaraujo-eng.github.io/cassino-pixel/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/cassino-pixel">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://gabrielaraujo-eng.github.io/clicker/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/clicker/main/assets/clicker-banner.png" alt="Prévia do Clicker" width="100%" /></a><br />
       <h3>Clicker</h3>
       <a href="https://gabrielaraujo-eng.github.io/clicker/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/clicker">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://gabrielaraujo-eng.github.io/5h-no-banheiro/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/5h-no-banheiro/main/assets/5h-no-banheiro-banner.png" alt="Prévia do 5h no Banheiro" width="100%" /></a><br />
       <h3>5h no Banheiro</h3>
       <a href="https://gabrielaraujo-eng.github.io/5h-no-banheiro/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/5h-no-banheiro">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://gabrielaraujo-eng.github.io/xadrez/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/xadrez/main/assets/xadrez-banner.png" alt="Prévia do Xadrez" width="100%" /></a><br />
       <h3>Xadrez</h3>
       <a href="https://gabrielaraujo-eng.github.io/xadrez/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/xadrez">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://gabrielaraujo-eng.github.io/a-cidade-prevista/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/a-cidade-prevista/main/assets/a-cidade-prevista-banner.png" alt="Banner de A Cidade Prevista" width="100%" /></a><br />
       <h3>A Cidade Prevista</h3>
       <a href="https://gabrielaraujo-eng.github.io/a-cidade-prevista/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/a-cidade-prevista">Repositório</a>
     </td>
-    <td></td>
   </tr>
 </table>
 
