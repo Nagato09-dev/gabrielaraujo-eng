@@ -34,10 +34,17 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
 
 <table width="100%">
   <tr>
-    <td align="center" colspan="2" width="100%">
-      <a href="https://gabrielaraujo-eng.github.io/Curso_senai/"><img src="https://opengraph.githubassets.com/1/gabrielaraujo-eng/Curso_senai" alt="Prévia do portfólio do Curso SENAI" width="100%" /></a><br />
-      <h3>Curso SENAI</h3>
-      <a href="https://gabrielaraujo-eng.github.io/Curso_senai/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/Curso_senai">Repositório</a>
+    <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/a-cidade-prevista/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/a-cidade-prevista/main/assets/a-cidade-prevista-banner.png" alt="Banner de A Cidade Prevista" width="100%" /></a><br />
+      <h3>A Cidade Prevista</h3>
+      <a href="https://gabrielaraujo-eng.github.io/a-cidade-prevista/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/a-cidade-prevista">Repositório</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/randow-new-gamew/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/randow-new-gamew/main/assets/randow-new-game-banner.png" alt="Banner do Randow New Gamew, jogo de RNG e abertura de baús" width="100%" /></a><br />
+      <h3>Randow New Gamew</h3>
+      <a href="https://gabrielaraujo-eng.github.io/randow-new-gamew/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/randow-new-gamew">Repositório</a>
     </td>
   </tr>
 </table>
