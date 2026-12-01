@@ -22,9 +22,16 @@ Sou estudante de Desenvolvimento de Sistemas no SENAI e gosto de construir solu�
 Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vite, JavaScript, lógica de programação, bancos de dados relacionais, Firebase e versionamento com Git e GitHub.
 
 ## Projeto em destaque
-**Manutenção Industrial · Banco de Dados · SENAI** é uma apresentação interativa desenvolvida pelo Grupo Vingadores do SENAI, mostrando como conceitos de bancos de dados podem ser aplicados à manutenção industrial. O projeto reúne 21 slides sobre fundamentos, modelagem relacional, dicionário de dados e exemplos SQL, além de quiz de revisão e do jogo original **Turno em Alerta**.
+**Manutenção Industrial · Banco de Dados · SENAI** é uma apresentação interativa desenvolvida pelo Grupo Vingadores do SENAI, mostrando como conceitos de bancos de dados podem ser aplicados à manutenção industrial. O projeto reúne **30 slides** sobre fundamentos, modelagem relacional, dicionário de dados e exemplos SQL, além de vídeo, quiz de revisão, código SQL, relatório de satisfação e do jogo original **Turno em Alerta**.
 - [Acessar a apresentação](https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/)
 - [Abrir o repositório](https://github.com/gabrielaraujo-eng/manutencao-industrial-banco-360)
+
+<p align="center">
+  <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">
+    <img src="assets/manutencao-industrial-qr.svg" alt="QR Code para acessar a apresentação Manutenção Industrial — Banco de Dados · SENAI" width="220" />
+  </a>
+</p>
+<p align="center"><sub>Aponte a câmera do celular para abrir a apresentação.</sub></p>
 
 <h1 align="center">PRÉ-VISUALIZAÇÕES DOS PROJETOS</h1>
 
