@@ -35,9 +35,9 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
 <table width="100%">
   <tr>
     <td align="center" width="50%">
-      <a href="https://gabrielaraujo-eng.github.io/a-cidade-prevista/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/a-cidade-prevista/main/assets/a-cidade-prevista-banner.png" alt="Banner de A Cidade Prevista" width="100%" /></a><br />
-      <h3>A Cidade Prevista</h3>
-      <a href="https://gabrielaraujo-eng.github.io/a-cidade-prevista/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/a-cidade-prevista">Repositório</a>
+      <a href="https://gabrielaraujo-eng.github.io/Curso_senai/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/Curso_senai/main/assets/encontro-dos-dedos-share.jpg" alt="Prévia do portfólio Curso SENAI" width="100%" /></a><br />
+      <h3>Curso SENAI</h3>
+      <a href="https://gabrielaraujo-eng.github.io/Curso_senai/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/Curso_senai">Repositório</a>
     </td>
   </tr>
 </table>
