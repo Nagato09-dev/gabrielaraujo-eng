@@ -35,7 +35,7 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
 <table width="100%">
   <tr>
     <td align="center" colspan="2" width="100%">
-      <a href="https://gabrielaraujo-eng.github.io/Curso_senai/"><img src="https://opengraph.githubassets.com/1/gabrielaraujo-eng/Curso_senai" alt="Prévia do portfólio do Curso SENAI" width="100%" /></a><br />
+      <a href="https://gabrielaraujo-eng.github.io/Curso_senai/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/Curso_senai/main/assets/curso-senai-profile-banner.png" alt="Banner personalizado do portfólio do Curso SENAI com as mãos do projeto e a foto de Gabriel Lúcio" width="100%" /></a><br />
       <h3>Curso SENAI</h3>
       <a href="https://gabrielaraujo-eng.github.io/Curso_senai/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/Curso_senai">Repositório</a>
     </td>
