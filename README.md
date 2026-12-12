@@ -185,6 +185,11 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
       <h3>Nébula — Sistema Operacional Web</h3>
       <a href="https://gabrielaraujo-eng.github.io/nebulaSO/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/nebulaSO">Repositório</a>
     </td>
+    <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/calistenia/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/calistenia/main/assets/calistenia-banner.png" alt="Banner do CALISTENIA, plataforma de avaliação e progressão de habilidades na calistenia" width="100%" /></a><br />
+      <h3>CALISTENIA — Avaliação e progressão</h3>
+      <a href="https://gabrielaraujo-eng.github.io/calistenia/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/calistenia">Repositório</a>
+    </td>
   </tr>
 </table>
 
