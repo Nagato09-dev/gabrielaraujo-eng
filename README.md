@@ -120,6 +120,11 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
       <h3>Randow New Gamew</h3>
       <a href="https://gabrielaraujo-eng.github.io/randow-new-gamew/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/randow-new-gamew">Repositório</a>
     </td>
+    <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/hackeando-o-sistema/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/hackeando-o-sistema/main/assets/banner-hackeando-o-sistema-terminal.webp" alt="Prévia do jogo Hackeando o Sistema" width="100%" /></a><br />
+      <h3>Hackeando o Sistema</h3>
+      <a href="https://gabrielaraujo-eng.github.io/hackeando-o-sistema/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/hackeando-o-sistema">Repositório</a>
+    </td>
   </tr>
 </table>
 
@@ -168,7 +173,23 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
       <h3>Manutenção Industrial — Banco de Dados · SENAI</h3>
       <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/manutencao-industrial-banco-360">Repositório</a>
     </td>
-    <td></td>
+    <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/roleta-do-caos/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/roleta-do-caos/main/assets/banner.png" alt="Prévia da Roleta do Caos" width="100%" /></a><br />
+      <h3>Roleta do Caos</h3>
+      <a href="https://gabrielaraujo-eng.github.io/roleta-do-caos/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/roleta-do-caos">Repositório</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/nebulaSO/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/nebulaSO/main/assets/nebula-banner.png" alt="Banner do Nébula, sistema operacional web" width="100%" /></a><br />
+      <h3>Nébula — Sistema Operacional Web</h3>
+      <a href="https://gabrielaraujo-eng.github.io/nebulaSO/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/nebulaSO">Repositório</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/calistenia/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/calistenia/main/assets/calistenia-banner.png" alt="Banner do CALISTENIA, plataforma de avaliação e progressão de habilidades na calistenia" width="100%" /></a><br />
+      <h3>CALISTENIA — Avaliação e progressão</h3>
+      <a href="https://gabrielaraujo-eng.github.io/calistenia/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/calistenia">Repositório</a>
+    </td>
   </tr>
 </table>
 
@@ -251,7 +272,6 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gabrielaraujo-eng&color=ff0000&style=for-the-badge&label=VISITAS" alt="Visitas ao perfil" />
   <img src="https://img.shields.io/github/followers/gabrielaraujo-eng?style=for-the-badge&color=ff0000&labelColor=000000&label=SEGUIDORES" alt="Seguidores no GitHub" />
   <img src="https://img.shields.io/github/stars/gabrielaraujo-eng?style=for-the-badge&color=ff0000&labelColor=000000&label=ESTRELAS" alt="Estrelas recebidas nos repositórios" />
 </p>
@@ -300,5 +320,5 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
 Curso Técnico em Desenvolvimento de Sistemas no SENAI, com estudos de desenvolvimento web, back-end, bancos de dados e modelagem. Em projetos de equipe, pratico comunicação, organização de tarefas e versionamento.
 
 - E-mail: [gabriellucio0908@gmail.com](mailto:gabriellucio0908@gmail.com)
-- LinkedIn: [Gabriel Lúcio de Araújo](https://www.linkedin.com/in/gabriel-lúcio-de-araújo-b179b93b4/)
-- Outra conta com estudos e projetos: [@Nagato09-dev](https://github.com/Nagato09-dev)
+- LinkedIn: [Gabriel Lúcio de Araújo(fora do ar, por enquanto.)](https://github.com/gabrielaraujo-eng)
+- GitHub: [@gabrielaraujo-eng](https://github.com/gabrielaraujo-eng)
